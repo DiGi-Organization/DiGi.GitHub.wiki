@@ -1,5 +1,3 @@
-# DiGi.GitHub Wiki
-
 DevOps updates manager using the GitHub API to automate updates checks, downloads, and releases tracking for plugins.
 
 * **Target Framework:** `netstandard2.0`
