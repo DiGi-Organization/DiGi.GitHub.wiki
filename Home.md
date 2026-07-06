@@ -2,6 +2,8 @@
 
 DevOps updates manager using the GitHub API to automate updates checks, downloads, and releases tracking for plugins.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
